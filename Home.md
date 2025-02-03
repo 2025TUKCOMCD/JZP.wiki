@@ -22,7 +22,8 @@ Welcome to the JZP wiki!
 ```json
 {
     "movieCalendar": "2025-02-15"
-}
+}```
+
 #### response example:
 ```json
 {
