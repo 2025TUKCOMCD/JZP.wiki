@@ -26,18 +26,28 @@ Welcome to the JZP wiki!
 #### response example:
 ```json
 {
-    "movieCalendar": "2025-02-15",
+    "movieCalendar": "2025-02-15T00:00:00.000+00:00",
     "movies": [
         {
-            "movieId": "b6c96ef2-25ed-4d96-8d9e-c81d348ae531",
-            "movieImage": "movie_image_url",
-            "movieName": "The Youth Movie",
-            "movieType": "Action",
-            "movieRating": "5",
-            "movieTime": "2025-02-03T14:00:00",
-            "movieSeatRemain": 100,
-            "movieTheater": "Theater 1"
-        }
+            "movieId": "36366334-3738-3431-2d65-3165622d3131",
+            "movieImage": "https://image.url/frozen.jpg",
+            "movieName": "겨울왕국",
+            "movieType": "판타지",
+            "movieRating": "7",
+            "movieTime": "2025-02-15",
+            "movieSeatRemain": 20,
+            "movieTheater": "1관"
+        },
+        {
+            "movieId": "36366334-3739-6666-2d65-3165622d3131",
+            "movieImage": "https://image.url/your_name.jpg",
+            "movieName": "너의 이름은",
+            "movieType": "애니",
+            "movieRating": "12",
+            "movieTime": "2025-02-15",
+            "movieSeatRemain": 18,
+            "movieTheater": "2관"
+        },
     ]
 }
 ```
@@ -52,6 +62,15 @@ Welcome to the JZP wiki!
   - `movieTheater: String`
 - Response:
   - `status: String`
+
+#### Request Example:
+```json
+{
+    "movieId": "36366334-3738-3431-2d65-3165622d3131",
+    "movieTime": "2025-02-15T14:00:00",
+    "movieTheater": "1관"
+}
+```
 
 #### response example:
 - success
@@ -73,16 +92,24 @@ Welcome to the JZP wiki!
 #### `POST /api/movie/seat`
 
 - Request Body:
-  - `movieId: UUID `
-  - `movieSeat: String `
-  - `disabled: int `
-  - `youth: int `
-  - `adult: int `
-  - `old: int `
+  - `movieId : UUID `
+  - `movieName : String `
+  - `movieTime : date `
+  - `movieSeat : String `
+  - `movietheater : String`
+
 - Response:
   - `success: Boolean`
   - `message: String`
   - `movieSeatRemain: int`
+
+#### Request Example:
+```json
+{
+???
+}
+
+```
 
 #### response example:
 - success
@@ -96,11 +123,11 @@ Welcome to the JZP wiki!
 ```
 {
     "success": false,
-    "message": "해당좌석을 예매할 수 없습니다."
+    "message": "해당 좌석을 예매할 수 없습니다."
 }
 ```
 
-### 3. 영화 좌석 저장
+### 4. 영화 인원수 저장
 
 #### `POST /api/movie/customer`
 
@@ -136,7 +163,7 @@ Welcome to the JZP wiki!
 }
 ```
 
-### 3. 영화 좌석 저장
+### 5. 영화 결제내역 조회
 
 #### `GET /api/movie/payment/history`
 
