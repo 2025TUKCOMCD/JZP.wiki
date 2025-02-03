@@ -9,12 +9,12 @@ Welcome to the JZP wiki!
 - Path Variable:
 - group: String ("youth", "old")
 - Request Body:
- - movieCalendar: Date (영화 상영일)
+  - movieCalendar: Date (영화 상영일)
 - Response:
- - success: Boolean
- - message: String
- - movieCalendar: Date (요청된 영화 날짜)
- - movies: List<MovieResponse> (영화 목록)
+  - success: Boolean
+  - message: String
+  - movieCalendar: Date (요청된 영화 날짜)
+  - movies: List<MovieResponse> (영화 목록)
 
 #### Request Example:
 ```json
