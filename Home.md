@@ -7,7 +7,7 @@ Welcome to the JZP wiki!
 #### `POST /api/movie/showmovie/{group}`
 
 - Path Variable:
-- group: String ("youth", "old")
+  - `group: String ("youth", "old")`
 - Request Body:
   - `movieCalendar: Date (영화 상영일)`
 - Response:
@@ -45,17 +45,25 @@ Welcome to the JZP wiki!
 ### 2. 영화 시간 저장
 
 #### `POST /api/movie/time`
-- **설명**: 특정 영화의 상영 시간과 상영관 정보 업데이트
 
-Request Body:
+- Request Body:
+  -`movieId: UUID`
+  -`movieTime: Date`
+  -`movieTheater: String`
+- Response:
+  -`status: String`
 
-movieId: 영화 UUID
-movieTime: 상영 시간 (형식: yyyy-MM-dd HH:mm:ss)
-movieTheater: 상영관 이름
-
-#### request example:
-```json
-{
-    "movieCalendar": "2025-02-15"
-}
 #### response example:
+```
+success
+{
+    "status": "success"
+}
+```
+```
+failed
+{
+    "status": "failed",
+    "message": "Movie not found"
+}
+```
