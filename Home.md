@@ -47,11 +47,11 @@ Welcome to the JZP wiki!
 #### `POST /api/movie/time`
 
 - Request Body:
-  -`movieId: UUID`
-  -`movieTime: Date`
-  -`movieTheater: String`
+  - `movieId: UUID`
+  - `movieTime: Date`
+  - `movieTheater: String`
 - Response:
-  -`status: String`
+  - `status: String`
 
 #### response example:
 ```
