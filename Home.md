@@ -19,11 +19,11 @@ Welcome to the JZP wiki!
         movies: List<MovieResponse> (영화 목록)
 
 #### Request Example:
-```json
+~~~json
 {
     "movieCalendar": "2025-02-15"
 }
-
+~~~
 
 #### response example:
 ```json
