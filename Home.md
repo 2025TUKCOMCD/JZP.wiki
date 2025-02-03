@@ -6,12 +6,11 @@ Welcome to the JZP wiki!
 
 #### `POST /api/movie/showmovie/{group}`
 
-- **요청 파라미터**: 
-    - Path Variable:
-    - group: String (사용자 그룹, 예: "youth", "old")
-    - Request Body:
-    - movieCalendar: Date (영화 상영일)
-        - Response:
+- Path Variable:
+- group: String (사용자 그룹, 예: "youth", "old")
+- Request Body:
+- movieCalendar: Date (영화 상영일)
+- Response:
         - success: Boolean
         - message: String
         - movieCalendar: Date (요청된 영화 날짜)
