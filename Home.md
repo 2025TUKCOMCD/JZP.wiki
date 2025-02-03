@@ -54,14 +54,14 @@ Welcome to the JZP wiki!
   - `status: String`
 
 #### response example:
+- success
 ```
-success
 {
     "status": "success"
 }
 ```
+- failed
 ```
-failed
 {
     "status": "failed",
     "message": "Movie not found"
