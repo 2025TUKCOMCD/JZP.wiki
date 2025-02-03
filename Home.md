@@ -6,17 +6,16 @@ Welcome to the JZP wiki!
 
 #### `POST /api/movie/showmovie/{group}`
 
-- **설명**: 사용자 그룹에 따라 추천 영화 리스트를 조회, 그룹은 `youth` (청소년) 또는 `old` (노인)으로 구분
 - **요청 파라미터**: 
     Path Variable:
-    group: String (사용자 그룹, 예: "youth", "old")
+    - group: String (사용자 그룹, 예: "youth", "old")
     Request Body:
-    movieCalendar: Date (영화 상영일)
+    -movieCalendar: Date (영화 상영일)
         Response:
-        success: Boolean
-        message: String
-        movieCalendar: Date (요청된 영화 날짜)
-        movies: List<MovieResponse> (영화 목록)
+        -success: Boolean
+        -message: String
+        -movieCalendar: Date (요청된 영화 날짜)
+        -movies: List<MovieResponse> (영화 목록)
 
 #### Request Example:
 ```json
