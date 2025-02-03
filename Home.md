@@ -67,3 +67,91 @@ Welcome to the JZP wiki!
     "message": "Movie not found"
 }
 ```
+
+### 3. 영화 좌석 저장
+
+#### `POST /api/movie/seat`
+
+- Request Body:
+  - `movieId: UUID `
+  - `movieSeat: String `
+  - `disabled: int `
+  - `youth: int `
+  - `adult: int `
+  - `old: int `
+- Response:
+  - `success: Boolean`
+  - `message: String`
+  - `movieSeatRemain: int`
+
+#### response example:
+- success
+```
+{
+    "success": true,
+    "movieSeatRemain": 40
+}
+```
+- failed
+```
+{
+    "success": false,
+    "message": "해당좌석을 예매할 수 없습니다."
+}
+```
+
+### 3. 영화 좌석 저장
+
+#### `POST /api/movie/customer`
+
+- Request Body:
+  - `movieId: UUID `
+  - `movieImage: String `
+  - `movieName: String `
+  - `movieType: String `
+  - `movieRating: String `
+  - `movieTime: Date `
+  - `movieSeatRemain: int `
+  - `movieTheater: String `
+  - `movieCustomerDisabled: int `
+  - `movieCustomerYouth: int `
+  - `movieCustomerAdult: int `
+  - `movieCustomerOld: int `
+  - `movieSeat: String `
+- Response:
+  - `status: String `
+
+#### response example:
+- success
+```
+{
+    "status": "success"
+}
+```
+- failed
+```
+{
+    "status": "failed",
+    "message": "영화 정보를 찾을 수 없습니다."
+}
+```
+
+### 3. 영화 좌석 저장
+
+#### `GET /api/movie/payment/history`
+
+
+#### response example:
+- success
+```
+{
+    "totalAmount": 50000,
+    "paymentHistory": [
+        {
+            "movieId": "123e4567-e89b-12d3-a456-426614174000",
+            "amount": 10000,
+            "paymentDate": "2025-02-03T10:00:00"
+        }
+    ]
+}
+```
