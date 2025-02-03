@@ -18,11 +18,12 @@ Welcome to the JZP wiki!
         movieCalendar: Date (요청된 영화 날짜)
         movies: List<MovieResponse> (영화 목록)
 
-#### request example:
+#### Request Example:
 ```json
 {
     "movieCalendar": "2025-02-15"
-}```
+}
+
 
 #### response example:
 ```json
