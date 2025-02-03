@@ -43,6 +43,7 @@ Welcome to the JZP wiki!
     ]
 }
 
+
 ### 2. 영화 시간 저장
 
 #### `POST /api/movie/time`
@@ -51,9 +52,7 @@ Welcome to the JZP wiki!
 Request Body:
 
 movieId: 영화 UUID
-
 movieTime: 상영 시간 (형식: yyyy-MM-dd HH:mm:ss)
-
 movieTheater: 상영관 이름
 
 #### request example:
