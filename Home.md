@@ -174,18 +174,10 @@ Welcome to the JZP wiki!
 
 - Request Body:
   - `movieId: UUID `
-  - `movieImage: String `
-  - `movieName: String `
-  - `movieType: String `
-  - `movieRating: String `
-  - `movieTime: Date `
-  - `movieSeatRemain: int `
-  - `movieTheater: String `
   - `movieCustomerDisabled: int `
   - `movieCustomerYouth: int `
   - `movieCustomerAdult: int `
   - `movieCustomerOld: int `
-  - `movieSeat: String `
 - Response:
   - `status: String `
 
@@ -193,10 +185,10 @@ Welcome to the JZP wiki!
 ```json
 {
     "movieId": "36366334-3738-3431-2d65-3165622d3131",
-    "movieName ": "겨울왕국",
-    "movieTime ": "12:00:00",
-    "movieSeat ": "A3,A4",
-    "movietheater ": "1관",
+    "movieCustomerDisabled": "0",
+    "movieCustomerDisabled": "3",
+    "movieCustomerDisabled": "2",
+    "movieCustomerDisabled": "1",
 }
 
 ```
