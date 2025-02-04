@@ -247,3 +247,41 @@ Welcome to the JZP wiki!
     "totalPrice": 43000
 }
 ```
+
+###7. 영화 예매내역 조회
+
+#### `POST /api/movie/ticket`
+
+- Request Body:
+  - `ticket_Id: UUID `
+
+#### Request Example:
+```json
+{
+    "ticket_Id": "cf3d9dfd-776a-4b44-b991-5fbac37edc96",
+}
+
+```
+```
+{
+    "movieHistory": [
+        {
+            "movie": {
+                "movieImage": "https://image.url/avengers-endgame.jpg",
+                "movieType": "애니",
+                "movieRating": "7",
+                "movieTime": "14:00:00",
+                "movieSeatRemain": 40,
+                "movieId": "36366334-3738-3431-2d65-3165622d3131",
+                "movieName": "겨울왕국",
+                "movieTheater": "1관"
+            },
+            "movieCustomer": {
+                "movieCustomerAdult": 2,
+                "movieCustomerDisabled": 1,
+                "movieCustomerYouth": 0,
+                "movieCustomerOld": 1
+            },
+            "ticketId": "cf3d9dfd-776a-4b44-b991-5fbac37edc96"}
+}
+```
