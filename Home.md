@@ -285,3 +285,17 @@ Welcome to the JZP wiki!
             "ticketId": "cf3d9dfd-776a-4b44-b991-5fbac37edc96"}
 }
 ```
+
+###7. 홈화면 배너 불러오기
+
+#### `get /api/movie/banner`
+
+
+#### Resopnse Example:
+```json
+{
+    "image_url:  string"
+}
+
+```
+
