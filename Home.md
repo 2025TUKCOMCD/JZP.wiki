@@ -144,10 +144,10 @@ Welcome to the JZP wiki!
 ```json
 {
     "movieId": "36366334-3738-3431-2d65-3165622d3131",
-    
-"movieTime": "12:00:00",   
-"movieTime": "12:00:00",   
-    "movieSeatRemain": "45"
+    "movieName ": "겨울왕국",
+    "movieTime ": "12:00:00",
+    "movieSeat ": "A3,A4",
+    "movietheater ": "1관",
 }
 
 ```
@@ -188,6 +188,18 @@ Welcome to the JZP wiki!
   - `movieSeat: String `
 - Response:
   - `status: String `
+
+#### Request Example:
+```json
+{
+    "movieId": "36366334-3738-3431-2d65-3165622d3131",
+    "movieName ": "겨울왕국",
+    "movieTime ": "12:00:00",
+    "movieSeat ": "A3,A4",
+    "movietheater ": "1관",
+}
+
+```
 
 #### response example:
 - success
