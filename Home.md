@@ -34,7 +34,7 @@ Welcome to the JZP wiki!
             "movieName": "겨울왕국",
             "movieType": "판타지",
             "movieRating": "7",
-            "movieTime": "2025-02-15",
+            "movieTime": "14:00:00",
             "movieSeatRemain": 20,
             "movieTheater": "1관"
         },
@@ -44,7 +44,7 @@ Welcome to the JZP wiki!
             "movieName": "너의 이름은",
             "movieType": "애니",
             "movieRating": "12",
-            "movieTime": "2025-02-15",
+            "movieTime": "14:00:00",
             "movieSeatRemain": 18,
             "movieTheater": "2관"
         },
@@ -58,7 +58,7 @@ Welcome to the JZP wiki!
 
 - Request Body:
   - `movieId: UUID`
-  - `movieTime: Date`
+  - `movieTime: Localtime`
   - `movieTheater: String`
 - Response:
   - `status: String`
@@ -67,7 +67,7 @@ Welcome to the JZP wiki!
 ```json
 {
     "movieId": "36366334-3738-3431-2d65-3165622d3131",
-    "movieTime": "2025-02-15T14:00:00",
+    "movieTime": "14:00:00",
     "movieTheater": "1관"
 }
 ```
@@ -96,11 +96,11 @@ Welcome to the JZP wiki!
   - `movieTime: Localtime`
   - `movieTheater: String`
 - Response:
-  - `movieCalendar: Date (요청된 영화 날짜)`
-  - `movieCalendar: Date (요청된 영화 날짜)`
-  - `movieCalendar: Date (요청된 영화 날짜)`
-  - `movieCalendar: Date (요청된 영화 날짜)`
-  - `movies: List<MovieResponse> (영화 목록)`
+  - `movieId: UUID`
+  - `movieCalendar: Date`
+  - `movieImage: String`
+  - `movieTime: Localtime`
+  - `movieTheater: String`
 
 #### Request Example:
 ```json
@@ -143,7 +143,11 @@ Welcome to the JZP wiki!
 #### Request Example:
 ```json
 {
-???
+    "movieId": "36366334-3738-3431-2d65-3165622d3131",
+    
+"movieTime": "12:00:00",   
+"movieTime": "12:00:00",   
+    "movieSeatRemain": "45"
 }
 
 ```
