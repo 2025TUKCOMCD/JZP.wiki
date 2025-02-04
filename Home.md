@@ -217,13 +217,33 @@ Welcome to the JZP wiki!
 - success
 ```
 {
-    "totalAmount": 50000,
-    "paymentHistory": [
+    "movieHistory": [
         {
-            "movieId": "123e4567-e89b-12d3-a456-426614174000",
-            "amount": 10000,
-            "paymentDate": "2025-02-03T10:00:00"
+            "movie": {
+                "movieImage": "https://image.url/avengers-endgame.jpg",
+                "movieType": "애니",
+                "movieRating": "7",
+                "movieTime": "14:00:00",
+                "movieSeatRemain": 40,
+                "movieId": "36366334-3738-3431-2d65-3165622d3131",
+                "movieName": "겨울왕국",
+                "movieTheater": "1관"
+            },
+            "price": {
+                "youthPrice": 0,
+                "oldPrice": 8000,
+                "adultPrice": 30000,
+                "disabledPrice": 5000
+            },
+            "movieCustomer": {
+                "movieCustomerAdult": 2,
+                "movieCustomerDisabled": 1,
+                "movieCustomerYouth": 0,
+                "movieCustomerOld": 1
+            },
+            "ticketId": "cf3d9dfd-776a-4b44-b991-5fbac37edc96"
         }
-    ]
+    ],
+    "totalPrice": 43000
 }
 ```
