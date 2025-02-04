@@ -87,7 +87,44 @@ Welcome to the JZP wiki!
 }
 ```
 
-### 3. 영화 좌석 저장
+### 3. 해당 시간 영화 불러오기
+
+#### `POST /api/movie/movietime
+
+- Request Body:
+  - `movieId: UUID`
+  - `movieTime: Localtime`
+  - `movieTheater: String`
+- Response:
+  - `movieCalendar: Date (요청된 영화 날짜)`
+  - `movieCalendar: Date (요청된 영화 날짜)`
+  - `movieCalendar: Date (요청된 영화 날짜)`
+  - `movieCalendar: Date (요청된 영화 날짜)`
+  - `movies: List<MovieResponse> (영화 목록)`
+
+#### Request Example:
+```json
+{
+    "movieId": "36366334-3738-3431-2d65-3165622d3131",
+    "movieTime": "12:00:00",   
+    "movieTheater": "1관"
+}
+```
+
+#### response example:
+```json
+{
+            "movieId": "36366334-3738-3431-2d65-3165622d3131",
+            "movieCalendar": "2025-02-15",
+            "movieImage": "https://image.url/frozen.jpg",
+            "movieName": "겨울왕국",
+            "movieTime": "12:00:00",
+            "movieTheater": "1관"
+}
+```
+
+
+### 4. 영화 좌석 저장
 
 #### `POST /api/movie/seat`
 
@@ -127,7 +164,7 @@ Welcome to the JZP wiki!
 }
 ```
 
-### 4. 영화 인원수 저장
+### 5. 영화 인원수 저장
 
 #### `POST /api/movie/customer`
 
@@ -163,7 +200,7 @@ Welcome to the JZP wiki!
 }
 ```
 
-### 5. 영화 결제내역 조회
+### 6. 영화 결제내역 조회
 
 #### `GET /api/movie/payment/history`
 
