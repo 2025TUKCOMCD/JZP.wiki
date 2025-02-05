@@ -294,7 +294,7 @@ Welcome to the JZP wiki!
 #### Resopnse Example:
 ```json
 {
-    "image_url:  string"
+    "movieImage" :"http://3.106.89.95/images/harry2.jpg"
 }
 
 ```
