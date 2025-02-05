@@ -176,10 +176,10 @@ Welcome to the JZP wiki!
 ```json
 {
     "movieId": "36366334-3738-3431-2d65-3165622d3131",
-    "movieCustomerDisabled": "0",
-    "movieCustomerDisabled": "3",
-    "movieCustomerDisabled": "2",
-    "movieCustomerDisabled": "1",
+    "movieCustomerDisabled": 0,
+    "movieCustomerYouth": 3,
+    "movieCustomerAdult": 2,
+    "movieCustomerOld": 1,
 }
 
 ```
@@ -242,18 +242,8 @@ Welcome to the JZP wiki!
 
 ###7. 영화 예매내역 조회
 
-#### `POST /api/movie/ticket`
+#### `GET/api/movie/ticket?ticketId=`
 
-- Request Body:
-  - `ticket_Id: UUID `
-
-#### Request Example:
-```json
-{
-    "ticket_Id": "cf3d9dfd-776a-4b44-b991-5fbac37edc96",
-}
-
-```
 ```
 {
     "movieHistory": [
