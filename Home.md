@@ -91,12 +91,8 @@ Welcome to the JZP wiki!
 
 ### 3. 해당 시간 영화 불러오기
 
-#### `POST /api/movie/movietime
+#### `GET /api/movie/movietime
 
-- Request Body:
-  - `movieId: UUID`
-  - `movieTime: Localtime`
-  - `movieTheater: String`
 - Response:
   - `movieId: UUID`
   - `movieCalendar: Date`
@@ -104,15 +100,6 @@ Welcome to the JZP wiki!
   - `movieTime: Localtime`
   - `movieTheater: String`
   - `movieGrade": String`
-
-#### Request Example:
-```json
-{
-    "movieId": "36366334-3738-3431-2d65-3165622d3131",
-    "movieTime": "12:00:00",   
-    "movieTheater": "1관"
-}
-```
 
 #### response example:
 ```json
