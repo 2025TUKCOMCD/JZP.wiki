@@ -226,7 +226,7 @@ Welcome to the JZP wiki!
             "movie": {
                 "movieImage": "https://image.url/avengers-endgame.jpg",
                 "movieType": "애니",
-                "movieRating": "7",
+                "movieRating": 7,
                 "movieTime": "14:00:00",
                 "movieSeatRemain": 40,
                 "movieId": "36366334-3738-3431-2d65-3165622d3131",
@@ -274,7 +274,7 @@ Welcome to the JZP wiki!
             "movie": {
                 "movieImage": "https://image.url/avengers-endgame.jpg",
                 "movieType": "애니",
-                "movieRating": "7",
+                "movieRating": 7,
                 "movieTime": "14:00:00",
                 "movieSeatRemain": 40,
                 "movieId": "36366334-3738-3431-2d65-3165622d3131",
