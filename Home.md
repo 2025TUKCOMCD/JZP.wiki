@@ -33,20 +33,22 @@ Welcome to the JZP wiki!
             "movieImage": "https://image.url/frozen.jpg",
             "movieName": "겨울왕국",
             "movieType": "판타지",
-            "movieRating": "7",
+            "movieRating": 7,
             "movieTime": "14:00:00",
             "movieSeatRemain": 20,
-            "movieTheater": "1관"
+            "movieTheater": "1관",
+            "movieGrade": "전체이용가"
         },
         {
             "movieId": "36366334-3739-6666-2d65-3165622d3131",
             "movieImage": "https://image.url/your_name.jpg",
             "movieName": "너의 이름은",
             "movieType": "애니",
-            "movieRating": "12",
+            "movieRating": 12,
             "movieTime": "14:00:00",
             "movieSeatRemain": 18,
             "movieTheater": "2관"
+            "movieGrade": "12세 이상"
         },
     ]
 }
@@ -101,6 +103,7 @@ Welcome to the JZP wiki!
   - `movieImage: String`
   - `movieTime: Localtime`
   - `movieTheater: String`
+  - `movieGrade": String`
 
 #### Request Example:
 ```json
@@ -120,6 +123,7 @@ Welcome to the JZP wiki!
             "movieName": "겨울왕국",
             "movieTime": "12:00:00",
             "movieTheater": "1관"
+            "movieGrade": "전체이용가"
 }
 ```
 
@@ -227,7 +231,8 @@ Welcome to the JZP wiki!
                 "movieSeatRemain": 40,
                 "movieId": "36366334-3738-3431-2d65-3165622d3131",
                 "movieName": "겨울왕국",
-                "movieTheater": "1관"
+                "movieTheater": "1관",
+                "movieGrade": "전체이용가"
             },
             "price": {
                 "youthPrice": 0,
@@ -274,7 +279,8 @@ Welcome to the JZP wiki!
                 "movieSeatRemain": 40,
                 "movieId": "36366334-3738-3431-2d65-3165622d3131",
                 "movieName": "겨울왕국",
-                "movieTheater": "1관"
+                "movieTheater": "1관",
+                "movieGrade": "전체이용가"
             },
             "movieCustomer": {
                 "movieCustomerAdult": 2,
