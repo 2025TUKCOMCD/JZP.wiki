@@ -91,7 +91,7 @@ Welcome to the JZP wiki!
 
 ### 3. 해당 시간 영화 불러오기
 
-#### `GET /api/movie/movietime?movieCalendar=2025-02-06&movieTime=14:00:00
+#### `GET /api/movie/movietime`
 
 - Response:
   - `movieId: UUID`
@@ -242,7 +242,7 @@ Welcome to the JZP wiki!
 
 ###7. 영화 예매내역 조회
 
-#### `GET/api/movie/ticket?ticketId=`
+#### `GET/api/movie/ticket`
 
 ```
 {
