@@ -240,7 +240,7 @@ Welcome to the JZP wiki!
 }
 ```
 
-###7. 영화 예매내역 조회
+### 7. 영화 예매내역 조회
 
 #### `GET/api/movie/ticket`
 
@@ -269,7 +269,7 @@ Welcome to the JZP wiki!
 }
 ```
 
-###7. 홈화면 배너 불러오기
+### 8. 홈화면 배너 불러오기
 
 #### `get /api/movie/banner`
 
