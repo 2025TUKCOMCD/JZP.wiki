@@ -34,7 +34,7 @@ Welcome to the JZP wiki!
             "movieName": "겨울왕국",
             "movieType": "판타지",
             "movieRating": 7,
-            "movieTime": "14:00:00",
+            "movieTime": "09:45~11:45",
             "movieSeatRemain": 20,
             "movieTheater": "1관",
             "movieGrade": "전체이용가"
@@ -45,7 +45,7 @@ Welcome to the JZP wiki!
             "movieName": "너의 이름은",
             "movieType": "애니",
             "movieRating": 12,
-            "movieTime": "14:00:00",
+            "movieTime": "10:25~12:00",
             "movieSeatRemain": 18,
             "movieTheater": "2관"
             "movieGrade": "12세 이상"
@@ -60,7 +60,7 @@ Welcome to the JZP wiki!
 
 - Request Body:
   - `movieId: UUID`
-  - `movieTime: Localtime`
+  - `movieTime: String`
   - `movieTheater: String`
 - Response:
   - `status: String`
@@ -69,7 +69,7 @@ Welcome to the JZP wiki!
 ```json
 {
     "movieId": "36366334-3738-3431-2d65-3165622d3131",
-    "movieTime": "14:00:00",
+    "movieTime": "09:45~11:45",
     "movieTheater": "1관"
 }
 ```
@@ -97,7 +97,7 @@ Welcome to the JZP wiki!
   - `movieId: UUID`
   - `movieCalendar: Date`
   - `movieImage: String`
-  - `movieTime: Localtime`
+  - `movieTime: String`
   - `movieTheater: String`
   - `movieGrade": String`
 
@@ -108,7 +108,7 @@ Welcome to the JZP wiki!
             "movieCalendar": "2025-02-15",
             "movieImage": "https://image.url/frozen.jpg",
             "movieName": "겨울왕국",
-            "movieTime": "12:00:00",
+            "movieTime": "09:45~11:45",
             "movieTheater": "1관"
             "movieGrade": "전체이용가"
 }
@@ -122,7 +122,7 @@ Welcome to the JZP wiki!
 - Request Body:
   - `movieId : UUID `
   - `movieName : String `
-  - `movieTime : date `
+  - `movieTime : String`
   - `movieSeat : String `
   - `movietheater : String`
 
@@ -136,7 +136,7 @@ Welcome to the JZP wiki!
 {
     "movieId": "36366334-3738-3431-2d65-3165622d3131",
     "movieName ": "겨울왕국",
-    "movieTime ": "12:00:00",
+    "movieTime ": "09:45~11:45",
     "movieSeat ": "A3,A4",
     "movietheater ": "1관",
 }
@@ -214,12 +214,12 @@ Welcome to the JZP wiki!
                 "movieImage": "https://image.url/avengers-endgame.jpg",
                 "movieType": "애니",
                 "movieRating": 7,
-                "movieTime": "14:00:00",
+                "movieTime": "09:45~11:45",
                 "movieSeatRemain": 40,
                 "movieId": "36366334-3738-3431-2d65-3165622d3131",
                 "movieName": "겨울왕국",
                 "movieTheater": "1관",
-                "movieGrade": "전체이용가"
+                "movieGrade": "ALL"
             },
             "price": {
                 "youthPrice": 0,
@@ -252,12 +252,12 @@ Welcome to the JZP wiki!
                 "movieImage": "https://image.url/avengers-endgame.jpg",
                 "movieType": "애니",
                 "movieRating": 7,
-                "movieTime": "14:00:00",
+                "movieTime": "09:45~11:45",
                 "movieSeatRemain": 40,
                 "movieId": "36366334-3738-3431-2d65-3165622d3131",
                 "movieName": "겨울왕국",
                 "movieTheater": "1관",
-                "movieGrade": "전체이용가"
+                "movieGrade": "ALL"
             },
             "movieCustomer": {
                 "movieCustomerAdult": 2,
