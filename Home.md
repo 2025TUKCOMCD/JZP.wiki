@@ -193,11 +193,12 @@ Welcome to the JZP wiki!
 #### Request Example:
 ```json
 {
-    "movieId": "36366334-3738-3431-2d65-3165622d3131",
-    "movieName ": "겨울왕국",
-    "movieTime ": "09:45~11:45",
-    "movieSeat ": "A3,A4",
-    "movietheater ": "1관",
+    "movieId": "94348aae-3ad4-44d2-a5c6-f2b632e181f5",
+    "movieName": "무파사: 라이온 킹",
+    "movieTime": "14:35~16:33",
+    "movieSeat":"A9",
+    "movieTheater": "2관"
+
 }
 
 ```
@@ -206,8 +207,10 @@ Welcome to the JZP wiki!
 - success
 ```
 {
+    "movieSeatRemain": 68,
     "success": true,
-    "movieSeatRemain": 40
+    "movieId": "94348aae-3ad4-44d2-a5c6-f2b632e181f5",
+    "movieSeat": "A1,A2,B2,A9"
 }
 ```
 - failed
