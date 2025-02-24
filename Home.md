@@ -15,11 +15,12 @@ Welcome to the JZP wiki!
   - `message: String`
   - `movieCalendar: Date (요청된 영화 날짜)`
   - `movies: List<MovieResponse> (영화 목록)`
+  - `times: List<MovieScheduleResponse> (영화시간 별 정보)`
 
 #### Request Example:
 ```json
 {
-    "movieCalendar": "2025-02-15"
+    "movieCalendar": "2025-02-25"
 }
 ```
 
@@ -29,28 +30,79 @@ Welcome to the JZP wiki!
     "movieCalendar": "2025-02-15T00:00:00.000+00:00",
     "movies": [
         {
-            "movieId": "36366334-3738-3431-2d65-3165622d3131",
-            "movieImage": "https://image.url/frozen.jpg",
-            "movieName": "겨울왕국",
-            "movieType": "판타지",
-            "movieRating": 7,
-            "movieTime": "09:45~11:45",
-            "movieSeatRemain": 20,
-            "movieTheater": "1관",
-            "movieGrade": "전체이용가"
+            "tmdbMovieId": 549509,
+            "movieImage": "https://image.tmdb.org/t/p/w500/dKFjxIZ6tPAUQInMKZCE3BfcrO2.jpg",
+            "movieName": "브루탈리스트",
+            "movieType": "드라마",
+            "movieRating": 15,
+            "movieTime": null,
+            "movieSeatRemain": 0,
+            "movieTheater": null,
+            "movieGrade": "ALL",
+            "times": [
+                {
+                    "movieId": "4b898010-ab1f-4b52-aca8-b70b2d49ff20",
+                    "movieTime": "11:50~15:25",
+                    "movieSeatRemain": 72,
+                    "movieTheater": "2관"
+                },
+                {
+                    "movieId": "4f739c07-5027-41ff-9f86-37eb0cb0379d",
+                    "movieTime": "12:05~15:40",
+                    "movieSeatRemain": 72,
+                    "movieTheater": "3관"
+                },
+                {
+                    "movieId": "765f35a3-fbbe-4829-8cf6-dde558230e93",
+                    "movieTime": "20:05~23:40",
+                    "movieSeatRemain": 72,
+                    "movieTheater": "2관"
+                },
+                {
+                    "movieId": "dfb6b379-85ec-447e-803a-40b900ae88a7",
+                    "movieTime": "23:20~02:55",
+                    "movieSeatRemain": 72,
+                    "movieTheater": "3관"
+                }
+            ]
         },
         {
-            "movieId": "36366334-3739-6666-2d65-3165622d3131",
-            "movieImage": "https://image.url/your_name.jpg",
-            "movieName": "너의 이름은",
-            "movieType": "애니",
-            "movieRating": 12,
-            "movieTime": "10:25~12:00",
-            "movieSeatRemain": 18,
-            "movieTheater": "2관"
-            "movieGrade": "12세 이상"
-        },
-    ]
+            "tmdbMovieId": 1201012,
+            "movieImage": "https://image.tmdb.org/t/p/w500/1K1PqJxOPHtsEPQLP243EJPsOvu.jpg",
+            "movieName": "둠 담",
+            "movieType": "코미디, 로맨스, 액션",
+            "movieRating": 20,
+            "movieTime": null,
+            "movieSeatRemain": 0,
+            "movieTheater": null,
+            "movieGrade": "15",
+            "times": [
+                {
+                    "movieId": "aa502760-ff6c-4556-a6d5-3fdf94f22274",
+                    "movieTime": "16:30~18:19",
+                    "movieSeatRemain": 72,
+                    "movieTheater": "1관"
+                },
+                {
+                    "movieId": "c45f673d-ae14-4e9b-b4ad-a8c4dbd344ed",
+                    "movieTime": "10:15~12:04",
+                    "movieSeatRemain": 72,
+                    "movieTheater": "3관"
+                },
+                {
+                    "movieId": "f1508ab8-a66b-4ac9-bc16-216835348994",
+                    "movieTime": "14:05~15:54",
+                    "movieSeatRemain": 72,
+                    "movieTheater": "3관"
+                },
+                {
+                    "movieId": "fb26e17c-ebb7-4479-9819-9e151f70664e",
+                    "movieTime": "15:00~16:49",
+                    "movieSeatRemain": 72,
+                    "movieTheater": "2관"
+                }
+            ]
+        }
 }
 ```
 
