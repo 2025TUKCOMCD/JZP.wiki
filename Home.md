@@ -278,6 +278,7 @@ Welcome to the JZP wiki!
                 "movieId": "36366334-3738-3431-2d65-3165622d3131",
                 "movieName": "겨울왕국",
                 "movieTheater": "1관",
+                "movieSeat": "A3,A4",
                 "movieGrade": "ALL"
             },
             "price": {
@@ -316,6 +317,7 @@ Welcome to the JZP wiki!
                 "movieId": "36366334-3738-3431-2d65-3165622d3131",
                 "movieName": "겨울왕국",
                 "movieTheater": "1관",
+                "movieSeat": "A3,A4",
                 "movieGrade": "ALL"
             },
             "movieCustomer": {
