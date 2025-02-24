@@ -149,21 +149,28 @@ Welcome to the JZP wiki!
   - `movieId: UUID`
   - `movieCalendar: Date`
   - `movieImage: String`
+  - `movieType: String`
   - `movieTime: String`
+  - `movieRating: Int`
   - `movieTheater: String`
   - `movieGrade": String`
+  - `movieSeat": String`
+  - `movieSeatRemain": Int`
 
 #### response example:
 ```json
-{
-            "movieId": "36366334-3738-3431-2d65-3165622d3131",
-            "movieCalendar": "2025-02-15",
-            "movieImage": "https://image.url/frozen.jpg",
-            "movieName": "겨울왕국",
-            "movieTime": "09:45~11:45",
-            "movieTheater": "1관"
-            "movieGrade": "전체이용가"
-}
+    {
+        "movieId": "7c96956f-971f-4465-917b-7782381c4622",
+        "movieImage": "https://image.tmdb.org/t/p/w500/7FlD5tJbYVtyJkRnhvGYqsMQVou.jpg",
+        "movieName": "백 인 액션",
+        "movieType": "액션, 코미디",
+        "movieRating": 19,
+        "movieTime": "22:35~00:29",
+        "movieTheater": "2관",
+        "movieGrade": "ALL",
+        "movieSeat": "A3,A4",
+        "movieSeatRemain": 70
+    }
 ```
 
 
