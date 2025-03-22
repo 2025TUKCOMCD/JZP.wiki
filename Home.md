@@ -346,7 +346,7 @@ Welcome to the JZP wiki!
 
 ```
 
-### 9. 영화 예매 내역 전송
+### 9. 영화 예매 내역 전송(폰번호, 예매번호 입력)
 
 #### `GET/api/movie/sendTicket`
 
@@ -365,7 +365,38 @@ Welcome to the JZP wiki!
 }
 ```
 
-### 10. 예매내역 출력
+### 10. 예매내역 출력(폰번호만)
+
+#### `POST /api/movie/sendTicketNum`
+
+- Request Body:
+  - `phoneNumber: String`
+
+#### Request Example:
+```json
+{
+"phoneNumber":"01012345678"
+}
+
+```
+
+#### response example:
+```
+{
+[영화_예매알림]
+[Web발신]
+
+
+영화명: 브루탈리스트
+예매번호: e44ddfcc-145e-46a9-8d81-42ae4768b476
+좌석: A2,A3
+상영일시: 11:50~15:25
+
+영화 상영시작 10분전에 입장해주세요.
+}
+```
+
+### 11. 예매내역 출력
 
 #### `POST /api/movie/Reservation`
 
@@ -373,18 +404,22 @@ Welcome to the JZP wiki!
   - `ticketId: UUID `
   - `phoneNumber: String`
 - Response:
-  - `movieImage: String `
-  - `movieImage: String `
-  - `movieImage: String `
+  - `movieImage: String`
+  - `movieTime: String`
+  - `movieGrade: String`
+  - `movieCalendar: Date`
+  - `movieSeat: String`
+  - `movieTheater: String`
+  - `createdAt: Date`
+  - `ticketId: UUID`
 
 #### Request Example:
 ```json
 {
-    "movieImage": "36366334-3738-3431-2d65-3165622d3131",
-    "movieCustomerDisabled": 0,
-    "movieCustomerYouth": 3,
-    "movieCustomerAdult": 2,
-    "movieCustomerOld": 1,
+
+"ticketId":"e44ddfcc-145e-46a9-8d81-42ae4768b476",
+"phoneNumber":"01012345678"
+
 }
 
 ```
