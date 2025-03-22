@@ -346,7 +346,7 @@ Welcome to the JZP wiki!
 
 ```
 
-### 9. 영화 예매 내역 전송(폰번호, 예매번호 입력)
+### 9. 예매내역 전송
 
 #### `GET/api/movie/sendTicket`
 
@@ -365,7 +365,7 @@ Welcome to the JZP wiki!
 }
 ```
 
-### 10. 예매내역 출력(폰번호만)
+### 10. 예매내역 전송(폰번호만 입력)
 
 #### `POST /api/movie/sendTicketNum`
 
