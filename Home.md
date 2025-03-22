@@ -444,5 +444,27 @@ Welcome to the JZP wiki!
 }
 ```
 
+### 12. 나이전송
+
+#### `POST /api/movie/agegroup`
+
+- Request Body:
+  - `ageGroup: String`
 
 
+#### Request Example:
+```json
+{
+
+"ageGroup":"아이"
+
+}
+
+```
+#### response example:
+- success
+```
+{
+"나이 전송 성공"
+}
+```
