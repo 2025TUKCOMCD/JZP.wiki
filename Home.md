@@ -348,7 +348,7 @@ Welcome to the JZP wiki!
 
 ### 9. 영화 예매 내역 전송
 
-#### `GET/api/movie/sendticket`
+#### `GET/api/movie/sendTicket`
 
 ```
 {
@@ -364,4 +364,50 @@ Welcome to the JZP wiki!
 영화 상영시작 10분전에 입장해주세요.
 }
 ```
+
+### 10. 예매내역 출력
+
+#### `POST /api/movie/Reservation`
+
+- Request Body:
+  - `ticketId: UUID `
+  - `phoneNumber: String`
+- Response:
+  - `movieImage: String `
+  - `movieImage: String `
+  - `movieImage: String `
+
+#### Request Example:
+```json
+{
+    "movieImage": "36366334-3738-3431-2d65-3165622d3131",
+    "movieCustomerDisabled": 0,
+    "movieCustomerYouth": 3,
+    "movieCustomerAdult": 2,
+    "movieCustomerOld": 1,
+}
+
+```
+
+#### response example:
+- success
+```
+{
+    "movie": {
+        "movieImage": "https://image.tmdb.org/t/p/w500/dKFjxIZ6tPAUQInMKZCE3BfcrO2.jpg",
+        "movieTime": "11:50~15:25",
+        "movieGrade": "ALL",
+        "movieName": "브루탈리스트",
+        "movieCalendar": "2025-02-24",
+        "movieSeat": "A2,A3",
+        "movieTheater": "2관"
+    },
+    "ticket": {
+        "createdAt": "2025-02-24T12:10:57.714+00:00",
+        "ticketId": "e44ddfcc-145e-46a9-8d81-42ae4768b476"
+    }
+}
+```
+
+
 
