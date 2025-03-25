@@ -468,3 +468,16 @@ Welcome to the JZP wiki!
 "나이 전송 성공"
 }
 ```
+
+### 12. 나이전송
+
+#### `GET /api/movie/user`
+
+
+#### response example:
+- success
+```
+{
+"아이"
+}
+```
