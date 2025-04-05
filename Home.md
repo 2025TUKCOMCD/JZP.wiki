@@ -296,7 +296,7 @@ Welcome to the JZP wiki!
                 "movieCustomerYouth": 0,
                 "movieCustomerOld": 1
             },
-            "ticketId": "cf3d9dfd-776a-4b44-b991-5fbac37edc96"
+            "ticketId": "1234567890123456"
         }
     ],
     "totalPrice": 43000
@@ -329,7 +329,7 @@ Welcome to the JZP wiki!
                 "movieCustomerYouth": 0,
                 "movieCustomerOld": 1
             },
-            "ticketId": "cf3d9dfd-776a-4b44-b991-5fbac37edc96"}
+            "ticketId": "1234567890123456"}
 }
 ```
 
@@ -357,7 +357,7 @@ Welcome to the JZP wiki!
 
 
 영화명: 브루탈리스트
-예매번호: e44ddfcc-145e-46a9-8d81-42ae4768b476
+예매번호: 1234567890123456
 좌석: A2,A3
 상영일시: 11:50~15:25
 
@@ -388,7 +388,7 @@ Welcome to the JZP wiki!
 
 
 영화명: 브루탈리스트
-예매번호: e44ddfcc-145e-46a9-8d81-42ae4768b476
+예매번호: 1234567890123456
 좌석: A2,A3
 상영일시: 11:50~15:25
 
@@ -401,7 +401,7 @@ Welcome to the JZP wiki!
 #### `POST /api/movie/Reservation`
 
 - Request Body:
-  - `ticketId: UUID `
+  - `ticketId: Long`
   - `phoneNumber: String`
 - Response:
   - `movieImage: String`
@@ -411,13 +411,13 @@ Welcome to the JZP wiki!
   - `movieSeat: String`
   - `movieTheater: String`
   - `createdAt: Date`
-  - `ticketId: UUID`
+  - `ticketId: Long`
 
 #### Request Example:
 ```json
 {
 
-"ticketId":"e44ddfcc-145e-46a9-8d81-42ae4768b476",
+"ticketId":"1234567890123456",
 "phoneNumber":"01012345678"
 
 }
@@ -439,7 +439,7 @@ Welcome to the JZP wiki!
     },
     "ticket": {
         "createdAt": "2025-02-24T12:10:57.714+00:00",
-        "ticketId": "e44ddfcc-145e-46a9-8d81-42ae4768b476"
+        "ticketId": "1234567890123456"
     }
 }
 ```
