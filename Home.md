@@ -273,33 +273,34 @@ Welcome to the JZP wiki!
     "movieHistory": [
         {
             "movie": {
-                "movieImage": "https://image.url/avengers-endgame.jpg",
-                "movieType": "애니",
-                "movieRating": 7,
-                "movieTime": "09:45~11:45",
-                "movieSeatRemain": 40,
-                "movieId": "36366334-3738-3431-2d65-3165622d3131",
-                "movieName": "겨울왕국",
-                "movieTheater": "1관",
-                "movieSeat": "A3,A4",
-                "movieGrade": "ALL"
+                "movieImage": "https://image.tmdb.org/t/p/w500/63tvLp9pYygvAaqWpikjTq9FHy7.jpg",
+                "movieType": "액션, 드라마",
+                "movieRating": 3,
+                "movieTime": "12:35~14:25",
+                "movieSeatRemain": 70,
+                "movieGrade": "ALL",
+                "movieId": "ce78fe94-d56b-44bc-a09c-b18df3fde828",
+                "movieName": "De lydløse",
+                "movieSeat": ["D2","D3"],
+                "movieCalendar": "2025-04-13",
+                "movieTheater": "1관"
             },
             "price": {
                 "youthPrice": 0,
-                "oldPrice": 8000,
+                "oldPrice": 0,
                 "adultPrice": 30000,
-                "disabledPrice": 5000
+                "disabledPrice": 0
             },
             "movieCustomer": {
                 "movieCustomerAdult": 2,
-                "movieCustomerDisabled": 1,
+                "movieCustomerDisabled": 0,
                 "movieCustomerYouth": 0,
-                "movieCustomerOld": 1
+                "movieCustomerOld": 0
             },
-            "ticketId": "1234567890123456"
+            "ticketId": 5777339749097827
         }
     ],
-    "totalPrice": 43000
+    "totalPrice": 30000
 }
 ```
 
@@ -309,27 +310,26 @@ Welcome to the JZP wiki!
 
 ```
 {
-    "movieHistory": [
-        {
-            "movie": {
-                "movieImage": "https://image.url/avengers-endgame.jpg",
-                "movieType": "애니",
-                "movieRating": 7,
-                "movieTime": "09:45~11:45",
-                "movieSeatRemain": 40,
-                "movieId": "36366334-3738-3431-2d65-3165622d3131",
-                "movieName": "겨울왕국",
-                "movieTheater": "1관",
-                "movieSeat": "A3,A4",
-                "movieGrade": "ALL"
-            },
-            "movieCustomer": {
-                "movieCustomerAdult": 2,
-                "movieCustomerDisabled": 1,
-                "movieCustomerYouth": 0,
-                "movieCustomerOld": 1
-            },
-            "ticketId": "1234567890123456"}
+    "movie": {
+        "movieImage": "https://image.tmdb.org/t/p/w500/63tvLp9pYygvAaqWpikjTq9FHy7.jpg",
+        "movieType": "액션, 드라마",
+        "movieRating": 3,
+        "movieTime": "12:35~14:25",
+        "movieSeatRemain": 70,
+        "movieGrade": "ALL",
+        "movieId": "ce78fe94-d56b-44bc-a09c-b18df3fde828",
+        "movieName": "De lydløse",
+        "movieCalendar": "2025-04-13",
+        "movieSeat": ["D2","D3"],
+        "movieTheater": "1관"
+    },
+    "movieCustomer": {
+        "movieCustomerAdult": 2,
+        "movieCustomerDisabled": 0,
+        "movieCustomerYouth": 0,
+        "movieCustomerOld": 0
+    },
+    "ticketId": 5777339749097827
 }
 ```
 
@@ -469,7 +469,7 @@ Welcome to the JZP wiki!
 }
 ```
 
-### 12. 나이전송
+### 13. 나이전송
 
 #### `GET /api/movie/user`
 
