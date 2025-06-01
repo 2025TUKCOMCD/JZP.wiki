@@ -481,3 +481,28 @@ Welcome to the JZP wiki!
 "아이"
 }
 ```
+
+### 14. kakaopay 호출
+#### `GET /api/movie/pay`
+
+
+#### response example:
+- success
+```
+{
+"https://online-payment.kakaopay.com/mockup/bridge/pc/pg/one-time/payment/2d54ac74e6a630998fd807510c4efd43ebad508883dd6d05604d64719537af43"
+}
+```
+
+### 15. kakaopay 결제 성공
+
+#### `GET /api/movie/pay`
+
+
+#### response example:
+- success
+```
+{
+"결제 성공. pg_token: 2b31a7ab92984f1c346f"
+}
+```
